@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VESPER — The Evening Collection | Furniture for Living, Dining & Bedroom</title>
+  <meta name="description" content="Explore Vesper’s Evening Collection of sofas, chairs, tables and beds in smoked oak, travertine and natural linen.">
+  <meta property="og:title" content="VESPER — The Evening Collection">
+  <meta property="og:image" content="/images/hero-wide.webp">
+  <link rel="icon" href="/v.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/cormorant-garamond-latin-500-normal.woff2">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/main.js"></script>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <button class="mobile icon" data-open="menu" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22"/></svg></button>
+      <a class="logo" href="#top">VESPER</a>
+      <nav><a href="#rooms">Rooms</a><a href="#collection">Collection</a><a href="#materials">Materials</a></nav>
+      <div class="tools">
+        <button class="icon" data-open="search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.7"/><path d="m16 16 6 6"/></svg></button>
+        <button data-open="bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 15H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg><span><span class="bagText">Bag </span>(<span data-count>0</span>)</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <picture>
+        <source media="(max-width:759px)" srcset="/images/hero-tall-sm.webp 540w, /images/hero-tall.webp 992w" sizes="100vw">
+        <img src="/images/hero-wide.webp" srcset="/images/hero-wide-sm.webp 1100w, /images/hero-wide.webp 1729w" sizes="100vw" fetchpriority="high" alt="The pale curved Serein sofa beside an arched window and a glowing floor lamp">
+      </picture>
+      <div class="wrap">
+        <div class="intro">
+          <div class="label">The evening collection</div>
+          <h1>The quiet<br><i>of home.</i></h1>
+          <a class="primary" href="#collection">Shop the collection <span class="arrow"></span></a>
+        </div>
+        <a class="line sofa" href="?piece=serein">Shop the Serein sofa <span class="arrow diagonal"></span></a>
+      </div>
+    </section>
+    <section class="wrap block rooms" id="rooms">
+      <div>
+        <h2>Shop by <i>room</i></h2>
+        <p>Begin with the room you have in mind.</p>
+        <a href="#collection" class="line">View all pieces <span class="arrow"></span></a>
+        <div class="controls mobile">
+          <button class="icon" aria-label="Previous room"><span class="arrow reverse"></span></button>
+          <button class="icon" aria-label="Next room"><span class="arrow"></span></button>
+        </div>
+      </div>
+      <div class="portraits"></div>
+    </section>
+    <section class="wrap block">
+      <div class="row heading"><h2 id="collection" tabindex="-1">The <i>collection</i></h2><div class="filters"></div></div>
+      <div class="grid"></div>
+    </section>
+    <section class="block study" id="materials">
+      <img loading="lazy" src="/images/orme-detail.webp" srcset="/images/orme-detail-sm.webp 1100w, /images/orme-detail.webp 2000w" sizes="(max-width:759px) 165vw,100vw" alt="Grain of the rounded smoked oak arm where it joins the Orme back post">
+      <div class="wrap">
+        <div class="label">A closer look</div>
+        <h2>Where oak<br><i>meets linen.</i></h2>
+        <p>A rounded oak arm follows the curve of the seat. Look closely at the grain as it turns toward the back.</p>
+        <a class="line" href="?piece=orme">Discover Orme <span class="arrow diagonal"></span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap row">
+    <a class="logo" href="#top">VESPER</a>
+    <nav></nav>
+    <a href="#top">Back to top <span class="arrow up"></span></a>
+  </footer>
+  <dialog aria-labelledby="title"></dialog>
+  <div class="sr" role="status"></div>
+</body>
+</html>
